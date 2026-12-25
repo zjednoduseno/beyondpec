@@ -2078,15 +2078,15 @@ input, select, textarea {
 			}
 
 		.icon.style1 {
-			color: #00ffcc;
+			color: #fff;
 		}
 
 		.icon.style2 {
-			color: #00f0ff;
+			color: #fff;
 		}
 
 		.icon.style3 {
-			color: #76ddff;
+			color: #fff;
 		}
 
 /* Image */
@@ -2497,7 +2497,8 @@ input, select, textarea {
 			input[type="button"].primary:hover,
 			button.primary:hover,
 			.button.primary:hover {
-				background-color: #ef5e4a !important;
+				background-color: #b4cded !important;
+				color: #0d1821 !important;
 			}
 
 			input[type="submit"].primary:active,
@@ -2505,7 +2506,7 @@ input, select, textarea {
 			input[type="button"].primary:active,
 			button.primary:active,
 			.button.primary:active {
-				background-color: #eb341c !important;
+				background-color: #b4cded !important;
 			}
 
 		input[type="submit"].disabled, input[type="submit"]:disabled,
